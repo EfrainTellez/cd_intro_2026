@@ -10,3 +10,6 @@ Repositorio de la clase de Introduccion a ciencia de datos 2026-1
 
 
 ![Texto alternativo](1.png.png)
+
+
+![Logo](https://github.com/rotabori/ensayo001/blob/main/carrito01.jpg)
